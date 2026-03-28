@@ -1,0 +1,28 @@
+{
+  "name": "website-healthchecker",
+  "version": "0.0.5",
+  "description": "Tool to do health checks on website",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "check-site": "tsx src/index.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Andre-John Mas",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^24.12.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@devmehq/open-graph-extractor": "^1.1.1",
+    "axios": "^1.13.5",
+    "cheerio": "^1.2.0",
+    "domino": "^2.1.6",
+    "page-metadata-parser": "^1.1.4"
+  },
+  "engines": {
+    "node": ">= 24"
+  }
+}
